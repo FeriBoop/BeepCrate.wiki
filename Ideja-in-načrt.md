@@ -32,9 +32,13 @@ Izdelava [zgoraj naveden ideje](#ideja) je planirana na obdobje dolžine 5-ih te
 Tekom razvoja se uporablja agilna metoda imenovana Kanban, oziroma Kanban tabla. Gre za eno, če ne celo najosnovnejšo metodo agilnega pristopa, ki temelji na t.i. karticah, ki predstavljajo posamezna opravila in se nahajajo na t.i. tabli. Vsako opravilo se lahko na tej tabli nahaja ali znotraj območja "še ne začeto", "v izdelavi" ali "že končano" (oz. različne variance tega). Ta opravila so na začetku razvoja v prvem območju, tekom njega se premikajo iz enega območja v drugega in so na koncu (zaželjeno vsa) v zadnjem območju. Za potrebe našega projekta se omejimo na 3 območja ("še ne začeto", "v izdelavi" ali "že končano") ter znotraj kartic pišemo le opravila vezana na programski (razvojni) del projekta (brez faz načrtovanja, dokumentiranja,...).
 Pomembno je izpostaviti tudi, da se vsako opravilo dodeli članu skupine, ko le ta začne z njegovim razvojem. Hkrati pa tudi, da se "commiti" na Githubu sproti povezujejo s posameznimi opravili (torej vsak pomemben "commit" mora pripadati vsaj enemu izmed podanih opravil na tabli).
 
+### Načrti sestankov
+Tekom razvoja se pričakujejo sestanki na tedenskem nivoju. Datum in ura sestanka se lahko spreminjajo iz tedna v teden, vendar je planirano imeti sestanke vsak torek dopoldne. Ti sestanki služijo sinhronizaciji dela in opravil med člani skupine. Ti sestanki so lahko različnih dolžin (odvisno od
+potrebe in količine narejena dela), vsekakor pa mora biti na njih opisano dosedanjo delo, prilaganje trenutnih opravil ter razdelitev dela za do prihodnjega sestanka. Izmed teh sestankov sta najpomembnejša prvi (začetni) sestanek, ki definira idejo in načrt, ter zaključni (zadnji), ki predstavlja krajši pregled in mnenje nad celotnim razvojem tega projekta (kaj smo naredili, česa nismo uspeli narediti, kje so bile težave ter plani za v prihodnje)
+
 ### Uporabljena orodja za izdelavo spletne aplikacije
 * React.js - za izdelavo spletne aplikacije na uporabniški strani ([dokumentacija](https://react.dev/learn)),
-* Node.js - okolje v katerem se ustvarja in poganja react spletna aplikacija ([dokumentacija](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)),
+* Node.js - okolje v katerem se ustvarja in poganja React spletna aplikacija ([dokumentacija](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)),
 * Tone.js (brez next) - knjižnica za ustvarjanje in predvajanje retro glasbe na spletnih straneh ([github](https://github.com/Tonejs/Tone.js)).
 
 ## Maketa
@@ -65,6 +69,21 @@ Za potrebe implementacije te ideje je potrebno definirati katere strukture se po
 Za potrebe uspešne izvršitve tega projekta je potrebno izvesti naslednja opravila:
 * Definiranje struktur,
 * Ustvarjanje vmesnika med našimi strukturami in knjižnico Tone.js,
-* Implementacijo generiranja nove melodije s privzetimi nastavitvami in vsemi toni,
-* Implementacijo mehanizma za predvajanje od začetka, od specificiranega indeksa in ustavljanje predvajanja,
-* 
+* Implementacija generiranja nove melodije s privzetimi nastavitvami in vsemi toni,
+* Implementacija mehanizma za predvajanje od začetka, od specificiranega indeksa in ustavljanje predvajanja,
+* Implementacija spreminjanja nastavitev frekvence tonov,
+* Implementacija shranjevanja in uvažanja melodij/tonov,
+* Implementacija izvažanja melodije v znane glasbene formate (.mp3, .wav),
+* Implementacija hkratnega predvajanja več tonov in melodij,
+* Implementacija index (home) spletne strani,
+* Implementacija "pomoč" spletne strani,
+* Implementacija komponente, ki prikazuje osnovne informacije o melodiji in se nahaja na index strani,
+* Implementacija komponente za spreminjanje nastavitev frekvenc,
+* Implementacija komponente za spreminjanje globalnih vrednosti (hitrost, metrum),
+* Implementacija komponente za predvajanje glasbe (predvajaj, predvajaj od, stop),
+* Implementacija komponente za izbiro dolžine tona,
+* Implementacija komponente za TUBS notacijo (matrika),
+* Implementacija samodejnega generiranja prazne matrike v primerih, ko uporabnik zapolni prostore prejšnje,
+* Implementacija komponente za shranjevanje in uvažanje podatkov,
+* Implementacija komponente za izvažanje glasbe,
+* Združevanje logike z React komponentami.
