@@ -28,7 +28,43 @@ Izdelava [zgoraj naveden ideje](#ideja) je planirana na obdobje dolžine 5-ih te
 * Discord - za izvajanje komunikacije in sestankov med člani projekta ([dokumentacija](https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord)),
 * Github wiki - za pisanje dokumentacije projekta ([dokumentacija](https://docs.github.com/en/communities/documenting-your-project-with-wikis)).
 
+### Uporabljena agilna metoda za razvoj projekta ([link](https://www.atlassian.com/agile/kanban))
+Tekom razvoja se uporablja agilna metoda imenovana Kanban, oziroma Kanban tabla. Gre za eno, če ne celo najosnovnejšo metodo agilnega pristopa, ki temelji na t.i. karticah, ki predstavljajo posamezna opravila in se nahajajo na t.i. tabli. Vsako opravilo se lahko na tej tabli nahaja ali znotraj območja "še ne začeto", "v izdelavi" ali "že končano" (oz. različne variance tega). Ta opravila so na začetku razvoja v prvem območju, tekom njega se premikajo iz enega območja v drugega in so na koncu (zaželjeno vsa) v zadnjem območju. Za potrebe našega projekta se omejimo na 3 območja ("še ne začeto", "v izdelavi" ali "že končano") ter znotraj kartic pišemo le opravila vezana na programski (razvojni) del projekta (brez faz načrtovanja, dokumentiranja,...).
+Pomembno je izpostaviti tudi, da se vsako opravilo dodeli članu skupine, ko le ta začne z njegovim razvojem. Hkrati pa tudi, da se "commiti" na Githubu sproti povezujejo s posameznimi opravili (torej vsak pomemben "commit" mora pripadati vsaj enemu izmed podanih opravil na tabli).
+
 ### Uporabljena orodja za izdelavo spletne aplikacije
-* React.js - za izdelavo spletne aplikacije na uporabniški strani ([dokumentacija](https://react.dev/learn))
-* Node.js - okolje v katerem se ustvarja in poganja react spletna aplikacija ([dokumentacija](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs))
-* Tone.js (brez next) - knjižnica za ustvarjanje in predvajanje retro glasbe na spletnih straneh ([github](https://github.com/Tonejs/Tone.js))
+* React.js - za izdelavo spletne aplikacije na uporabniški strani ([dokumentacija](https://react.dev/learn)),
+* Node.js - okolje v katerem se ustvarja in poganja react spletna aplikacija ([dokumentacija](https://nodejs.org/en/learn/getting-started/introduction-to-nodejs)),
+* Tone.js (brez next) - knjižnica za ustvarjanje in predvajanje retro glasbe na spletnih straneh ([github](https://github.com/Tonejs/Tone.js)).
+
+## Maketa
+Maketa je sestavni del faze razvoja, saj omogoča vizualno reprezentacijo ciljnega produkta. Naša maketa prikazuje različne komponente, ki sestavljajo ciljno spletno aplikacijo.
+Na maketi je vidno, da ima naša spletna aplikacija 3 strani (index oz. domačo, pomoč in urejanje melodije). Domača spletna stran je sestavljena iz komponent kot so: 
+* shrani/uvozi podatke,
+* izvozi v glasbeni zapis,
+* povezavo na "pomoč" stran,
+* Ustvari novo melodijo,
+* prikaz podatkov melodije (če je ta ustvarjena), kot so: ime, barva, nastavitve in gumb, ki uporabniku odpre stran za urejanje.
+
+Stran za pomoč vsebuje povezano na ta dokument oziroma dokumentacijo, medtem ko je stran za urejanje melodije sestavljena iz:
+* konzole za upravljanje z nastavitvami (uporabnik lahko nastavlja lastnosti frekvenc, izbira katero dolžino note želi zapisati, spreminja globalne podatke vseh melodij - hitrost in metrum, glasnost, predvajanje in ustavljanje glasbe in vnaprej definirane nastavitve frekvenc),
+* matrika v katero lahko uporabnik klikne in tako določi katera nota, kdaj in za kako dolgo se bo predvajala
+* gumb za nazaj na domačo stran
+
+DODAJ SLIKE MAKET
+
+## Definiranje struktur
+Za potrebe implementacije te ideje je potrebno definirati katere strukture se potrebujejo in kaj se znotraj njih nahaja. Za uspešno implementacijo vseh podanih zahtev potrebujemo ustvariti vsaj 5 struktur. Te so:
+* Track oz. Melodija - vsebuje naslov, barvo (za lažje razločevanje), tabelo tonov, referenco na nastavitve in referenco na Tone.js objekt ter glasnost,
+* Nastavitve - vsebuje vrsto frekvence, glasnost, napad, razpad, vzdrževanje, izpust, tip filtra, porezane frekvence, q parameter, količino odmeva in zakasnitve ter ali je melodija nema ali ne,
+* Ton - vsebuje ime, frekvenco in seznam not, ki so vezane na ta ton (vsebuje strukturo, ki shranjuje pozicijo in dolžino trajanja not)
+* Objekt za delo z Tone-js knjižnico (definira sintetizator in kliče metode te knjižnice),
+* Globalne nastavitve - hitrost, metrum in pozicijo predvajanja.
+
+## Definiranje opravil
+Za potrebe uspešne izvršitve tega projekta je potrebno izvesti naslednja opravila:
+* Definiranje struktur,
+* Ustvarjanje vmesnika med našimi strukturami in knjižnico Tone.js,
+* Implementacijo generiranja nove melodije s privzetimi nastavitvami in vsemi toni,
+* Implementacijo mehanizma za predvajanje od začetka, od specificiranega indeksa in ustavljanje predvajanja,
+* 
