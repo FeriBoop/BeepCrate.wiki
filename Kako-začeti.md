@@ -52,7 +52,7 @@ Znotraj te mape se nahajajo definicije struktur naše aplikacije ter funkcije za
 5. TrackSettings.mjs - Datoteka, ki definira različne nastavitvene podatke za posamezne sintetizatorje glasbe, ki jih omogoča Tone.js knjižnica. Omogoča spreminjanje tipa valovanja, deoglaševanja tona, glasnosti, napada, razpada, vzdrževanja in opuščanja tona, ter spreminjanje filtrov, odmeva, zamika ter nemosti zvoka.
 6. ImportAndExport.mjs - Datoteka, ki vsebuje funkciji za izvoz podatkov (objektov) v .json datoteko in uvažanje podatkov melodije iz .json datoteke
 
-### POTREBNO DODATI ŠE KOMPONENTE TULE NOTR
+### [Dokumentacija kode](code-documentation.md)
 
 ### Datoteka App.js
 Gre za vstopno datoteko naše aplikacije. Je korenska komponenta, ki vključuje vse ostale React komponente.
