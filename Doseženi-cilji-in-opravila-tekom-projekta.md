@@ -1,4 +1,4 @@
-## Opravila oz. funkcionalnosti ki so uspešno implementirana v celoti
+## Opravila oz. funkcionalnosti, ki so uspešno implementirana v celoti
 Vse v celoti implementirane funkcionalnosti, ki smo jih uspeli implementirati tekom teh 5 tednov, so zapisane v [odseku navodila za uporabo](https://github.com/FeriBoop/BeepCrate/wiki/Navodila-za-uporabo-spletne-aplikacije#kaj-omogo%C4%8Da-spletna-aplikacija). Poleg njih se tam nahaja tudi priročnik za uporabo le teh.
 
 ## Opravila, ki smo jih začeli implementirati, vendar še ne delujejo v celoti

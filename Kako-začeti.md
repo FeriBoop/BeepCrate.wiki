@@ -34,7 +34,7 @@ npm start dev
 ```
 
 ## Kako nadaljevati?
-Ko prispete do te točke, ste uspešno namestili in zagnali naš projekt. Kot rezultat bi morali pred seboj videti delujočo spletno aplikacijo za generiranje glasbe (privzeto se Vam bo odprla na localhost:3000 naslovu). Naslednji korak, ki Vas čaka je podrobnejše prebiranje in razumevanje naše kode. Za hitrejše in lažje spoznavanje naše kode sledi kratek opis vseh datotek znotraj projekta. Če pa želite še podrobnejšo obrazložitev posameznih datotek, pa kliknite na sledeči [link](). 
+Ko prispete do te točke, ste uspešno namestili in zagnali naš projekt. Kot rezultat bi morali pred seboj videti delujočo spletno aplikacijo za generiranje glasbe (privzeto se vaš bo odprla na localhost:3000 naslovu). Naslednji korak, ki vaš čaka je podrobnejše prebiranje in razumevanje naše kode. Za hitrejše in lažje spoznavanje naše kode sledi kratek opis vseh datotek znotraj projekta. Če pa želite še podrobnejšo obrazložitev posameznih datotek, pa kliknite na sledeči [link](). 
 
 **Vsa pomembna koda se nahaja znotraj mape src (source).**
 
