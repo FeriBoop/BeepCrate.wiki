@@ -55,7 +55,8 @@ Stran za pomoč vsebuje povezano na ta dokument oziroma dokumentacijo, medtem ko
 * matrika v katero lahko uporabnik klikne in tako določi katera nota, kdaj in za kako dolgo se bo predvajala
 * gumb za nazaj na domačo stran
 
-DODAJ SLIKE MAKET
+![20241022_100320](https://github.com/user-attachments/assets/5cee9bf2-bd46-47cb-84e0-01d70bf99864)
+
 
 ## Definiranje struktur
 Za potrebe implementacije te ideje je potrebno definirati katere strukture se potrebujejo in kaj se znotraj njih nahaja. Za uspešno implementacijo vseh podanih zahtev potrebujemo ustvariti vsaj 5 struktur. Te so:
