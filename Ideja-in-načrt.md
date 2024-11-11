@@ -57,7 +57,6 @@ Stran za pomoč vsebuje povezano na ta dokument oziroma dokumentacijo, medtem ko
 
 ![20241022_100320](https://github.com/user-attachments/assets/5cee9bf2-bd46-47cb-84e0-01d70bf99864)
 
-
 ## Definiranje struktur
 Za potrebe implementacije te ideje je potrebno definirati katere strukture se potrebujejo in kaj se znotraj njih nahaja. Za uspešno implementacijo vseh podanih zahtev potrebujemo ustvariti vsaj 5 struktur. Te so:
 * Track oz. Melodija - vsebuje naslov, barvo (za lažje razločevanje), tabelo tonov, referenco na nastavitve in referenco na Tone.js objekt ter glasnost,
